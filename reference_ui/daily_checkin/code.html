@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Check-In | CalmAnx</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary-container": "#224228",
+                    "surface-container": "#f2ede9",
+                    "surface-bright": "#fef8f4",
+                    "secondary": "#64597e",
+                    "on-background": "#1d1b19",
+                    "surface-variant": "#e6e2de",
+                    "secondary-fixed-dim": "#cec0eb",
+                    "primary": "#456649",
+                    "on-primary-fixed": "#01210a",
+                    "on-secondary-fixed-variant": "#4c4165",
+                    "on-error": "#ffffff",
+                    "surface-dim": "#ded9d5",
+                    "surface-container-highest": "#e6e2de",
+                    "on-tertiary": "#ffffff",
+                    "inverse-surface": "#32302e",
+                    "on-surface-variant": "#424841",
+                    "on-primary-fixed-variant": "#2e4e33",
+                    "error-container": "#ffdad6",
+                    "on-tertiary-container": "#573039",
+                    "on-secondary": "#ffffff",
+                    "surface": "#fef8f4",
+                    "on-secondary-fixed": "#1f1637",
+                    "outline": "#727971",
+                    "tertiary-container": "#cd98a2",
+                    "primary-fixed-dim": "#abd0ac",
+                    "tertiary-fixed": "#ffd9df",
+                    "on-secondary-container": "#64597e",
+                    "surface-tint": "#456649",
+                    "on-tertiary-fixed-variant": "#643b44",
+                    "on-tertiary-fixed": "#311119",
+                    "tertiary": "#7e525b",
+                    "background": "#fef8f4",
+                    "secondary-container": "#e2d3ff",
+                    "inverse-on-surface": "#f5f0ec",
+                    "surface-container-low": "#f8f3ef",
+                    "primary-fixed": "#c6ecc7",
+                    "inverse-primary": "#abd0ac",
+                    "surface-container-lowest": "#ffffff",
+                    "tertiary-fixed-dim": "#f0b8c2",
+                    "secondary-fixed": "#e9ddff",
+                    "error": "#ba1a1a",
+                    "primary-container": "#8baf8d",
+                    "on-surface": "#1d1b19",
+                    "surface-container-high": "#ece7e3",
+                    "outline-variant": "#c2c8bf",
+                    "on-primary": "#ffffff",
+                    "on-error-container": "#93000a"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Plus Jakarta Sans"],
+                    "label": ["Plus Jakarta Sans"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background: linear-gradient(135deg, #F5F0EC 0%, #E8F0EA 100%);
+            min-height: 100vh;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-edge {
+            border-top: 0.5px solid rgba(255, 255, 255, 0.2);
+            border-left: 0.5px solid rgba(255, 255, 255, 0.2);
+        }
+        input[type="range"]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            height: 32px;
+            width: 32px;
+            border-radius: 50%;
+            background: #456649;
+            cursor: pointer;
+            box-shadow: 0 4px 12px rgba(69, 102, 73, 0.2);
+        }
+        .bento-card {
+            transition: transform 0.2s ease;
+        }
+        .bento-card:active {
+            transform: scale(0.98);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="text-on-surface antialiased pb-32">
+<!-- Top App Bar -->
+<header class="docked full-width top-0 pt-4 z-40 bg-transparent">
+<div class="flex justify-between items-center px-6 w-full max-w-md mx-auto">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="close up portrait of a smiling woman with gentle eyes in soft natural morning light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCysaR44fAwdUNaJJp6TI4Qov5RYsNmOlDsh4QpwmU7tOA6bRyR092-GkdSo22nuJ3yd42lVFixPf2XGqxuYwjR_fFO7Ir_lxKe3ZV5NabxyBNGCXCquZx9xv_Mk30HV_A1HSKrL2IJz7Yk2vwG9OWMwLUHLCVcX4OaRlMXjJAddMlzUmRu0Q4a_7Tq-O7MGA6iQXpdz0uf4VBn2XVZAO4DBKEAUoI9gnvyRrfFhN2RgLaWglbgexBtl7_SGZbP3UPN2_tOnWIhQlCX"/>
+</div>
+<h1 class="text-2xl font-bold text-[#456649] dark:text-[#8BAF8D] font-headline tracking-tight">Good morning, Jamie</h1>
+</div>
+<button class="text-[#456649] dark:text-[#8BAF8D] hover:opacity-80 transition-opacity">
+<span class="material-symbols-outlined" data-icon="calendar_today">calendar_today</span>
+</button>
+</div>
+</header>
+<main class="max-w-md mx-auto px-6 mt-8 space-y-12">
+<!-- Hero Section: Daily Intention -->
+<section class="space-y-4">
+<h2 class="text-4xl font-headline font-extrabold text-on-surface tracking-tight leading-tight">How does your mind feel right now?</h2>
+<p class="text-on-surface-variant font-body text-lg leading-relaxed">Let's take a breath and map your internal landscape.</p>
+</section>
+<!-- Anxiety Slider: The Mood Slider -->
+<section class="surface-container-lowest rounded-lg p-8 space-y-8 shadow-[0_12px_48px_rgba(29,27,25,0.03)] bento-card">
+<div class="flex justify-between items-end">
+<span class="text-xs font-bold font-label uppercase tracking-widest text-on-surface-variant/60">Anxiety Level</span>
+<span class="text-5xl font-headline font-extrabold text-primary">4</span>
+</div>
+<div class="relative py-4">
+<input class="w-full h-3 bg-surface-container-highest rounded-full appearance-none cursor-pointer accent-primary" max="10" min="1" type="range" value="4"/>
+<div class="flex justify-between mt-6 px-1">
+<span class="text-sm font-medium font-body text-on-surface-variant">Calm</span>
+<span class="text-sm font-medium font-body text-on-surface-variant">Severe</span>
+</div>
+</div>
+</section>
+<!-- Trigger Chips: Asymmetric Bento Grid -->
+<section class="space-y-6">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary/40" data-icon="psychology">psychology</span>
+<h3 class="text-xl font-headline font-bold text-on-surface">Identify Triggers</h3>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<!-- Large Trigger -->
+<div class="col-span-2 surface-container-low rounded-lg p-6 flex items-center justify-between hover:bg-surface-container-lowest transition-colors cursor-pointer group">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-container">
+<span class="material-symbols-outlined" data-icon="work">work</span>
+</div>
+<span class="font-headline font-bold text-lg">Work &amp; Projects</span>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-primary transition-colors" data-icon="check_circle">check_circle</span>
+</div>
+<!-- Small Trigger 1 -->
+<div class="surface-container-low rounded-lg p-5 space-y-4 hover:bg-surface-container-lowest transition-colors cursor-pointer border-[0.5px] border-transparent hover:border-primary/10">
+<div class="w-10 h-10 rounded-full bg-tertiary-container flex items-center justify-center text-on-tertiary-container">
+<span class="material-symbols-outlined" data-icon="bedtime">bedtime</span>
+</div>
+<span class="font-headline font-bold block">Sleep Quality</span>
+</div>
+<!-- Small Trigger 2 -->
+<div class="bg-gradient-to-br from-[#456649] to-[#8BAF8D] rounded-lg p-5 space-y-4 text-white shadow-lg">
+<div class="w-10 h-10 rounded-full bg-white/20 flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="groups">groups</span>
+</div>
+<span class="font-headline font-bold block">Social Events</span>
+</div>
+<!-- Small Trigger 3 -->
+<div class="surface-container-low rounded-lg p-5 space-y-4 hover:bg-surface-container-lowest transition-colors cursor-pointer">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined" data-icon="favorite">favorite</span>
+</div>
+<span class="font-headline font-bold block">Physical Health</span>
+</div>
+<!-- Small Trigger 4 -->
+<div class="surface-container-low rounded-lg p-5 space-y-4 hover:bg-surface-container-lowest transition-colors cursor-pointer">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined" data-icon="finance">finance</span>
+</div>
+<span class="font-headline font-bold block">Finances</span>
+</div>
+</div>
+</section>
+<!-- Journal Note: Soft Tray Input -->
+<section class="space-y-4">
+<h3 class="text-xl font-headline font-bold text-on-surface px-1">Any specific thoughts?</h3>
+<div class="surface-container-low rounded-lg p-6 min-h-[140px] focus-within:bg-surface-container-lowest focus-within:ring-2 focus-within:ring-primary/20 transition-all duration-300">
+<textarea class="w-full bg-transparent border-none focus:ring-0 font-body text-on-surface-variant placeholder:text-on-surface-variant/40 resize-none" placeholder="Type your reflections here..." rows="4"></textarea>
+</div>
+</section>
+<!-- Save Button: Signature Gradient -->
+<section class="pt-4">
+<button class="w-full py-5 rounded-xl bg-gradient-to-br from-[#456649] to-[#8BAF8D] text-white font-headline font-bold text-lg shadow-[0_12px_24px_rgba(69,102,73,0.3)] active:scale-95 transition-all">
+                Complete Check-In
+            </button>
+<p class="text-center mt-6 text-on-surface-variant/50 font-label text-xs uppercase tracking-[0.2em]">Log #428 • Updated 2m ago</p>
+</section>
+</main>
+<!-- Navigation Shell -->
+<nav class="fixed bottom-6 left-0 right-0 z-50 flex justify-around items-center h-20 px-2 bg-[#F5F0EC]/70 dark:bg-[#1D1B19]/70 backdrop-blur-2xl fixed bottom-6 left-1/2 -translate-x-1/2 w-[92%] rounded-full border-[0.5px] border-white/20 shadow-[0_12px_48px_rgba(29,27,25,0.05)] glass-edge">
+<a class="flex flex-col items-center justify-center text-[#1D1B19]/50 dark:text-white/50 px-4 py-2 hover:bg-[#8BAF8D]/10 rounded-full transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-medium text-[11px] font-body mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-gradient-to-br from-[#456649] to-[#8BAF8D] text-white rounded-full px-4 py-2 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="self_care" style="font-variation-settings: 'FILL' 1;">self_care</span>
+<span class="font-medium text-[11px] font-body mt-1">Check-In</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#1D1B19]/50 dark:text-white/50 px-4 py-2 hover:bg-[#8BAF8D]/10 rounded-full transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="menu_book">menu_book</span>
+<span class="font-medium text-[11px] font-body mt-1">Learn</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#1D1B19]/50 dark:text-white/50 px-4 py-2 hover:bg-[#8BAF8D]/10 rounded-full transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="analytics">analytics</span>
+<span class="font-medium text-[11px] font-body mt-1">Insights</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#1D1B19]/50 dark:text-white/50 px-4 py-2 hover:bg-[#8BAF8D]/10 rounded-full transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="font-medium text-[11px] font-body mt-1">Settings</span>
+</a>
+</nav>
+</body></html>

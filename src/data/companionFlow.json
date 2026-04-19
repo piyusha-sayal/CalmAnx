@@ -1,0 +1,103 @@
+{
+  "id": "companion-default",
+  "title": "I'm Here With You",
+  "steps": [
+    {
+      "id": "welcome",
+      "type": "message",
+      "voice": true,
+      "content": "Hey. I'm right here with you. You don't have to face this alone.",
+      "next": "check-body"
+    },
+    {
+      "id": "check-body",
+      "type": "prompt",
+      "voice": true,
+      "content": "Can you feel your feet on the floor right now?",
+      "options": [
+        { "label": "Yes, I feel them", "next": "feet-good" },
+        { "label": "I'm not sure", "next": "feet-guide" }
+      ]
+    },
+    {
+      "id": "feet-guide",
+      "type": "message",
+      "voice": true,
+      "content": "Press your feet gently into the floor. Feel the weight. You are here, you are safe.",
+      "next": "feet-good"
+    },
+    {
+      "id": "feet-good",
+      "type": "message",
+      "voice": true,
+      "content": "Good. Now let's slow your breath together.",
+      "next": "breath-in"
+    },
+    {
+      "id": "breath-in",
+      "type": "timed",
+      "voice": true,
+      "content": "Breathe in slowly… 2… 3… 4…",
+      "duration": 4000,
+      "next": "breath-hold"
+    },
+    {
+      "id": "breath-hold",
+      "type": "timed",
+      "voice": true,
+      "content": "Hold… 2… 3… 4…",
+      "duration": 4000,
+      "next": "breath-out"
+    },
+    {
+      "id": "breath-out",
+      "type": "timed",
+      "voice": true,
+      "content": "Breathe out slowly… 2… 3… 4… 5… 6…",
+      "duration": 6000,
+      "next": "check-anxiety"
+    },
+    {
+      "id": "check-anxiety",
+      "type": "prompt",
+      "voice": true,
+      "content": "How are you feeling now?",
+      "options": [
+        { "label": "Better, keep going", "next": "affirmation" },
+        { "label": "Still anxious", "next": "still-anxious" },
+        { "label": "Much calmer", "next": "closing" }
+      ]
+    },
+    {
+      "id": "still-anxious",
+      "type": "message",
+      "voice": true,
+      "content": "That's completely okay. Anxiety takes time to soften. Let's try one more breath together.",
+      "next": "breath-in"
+    },
+    {
+      "id": "affirmation",
+      "type": "message",
+      "voice": true,
+      "content": "You're doing really well. This feeling is temporary — it will pass, just like it always has.",
+      "next": "grounding-senses"
+    },
+    {
+      "id": "grounding-senses",
+      "type": "interactive",
+      "voice": true,
+      "content": "Look around and name 3 things you can see right now.",
+      "inputType": "list",
+      "count": 3,
+      "placeholder": "I see…",
+      "next": "closing"
+    },
+    {
+      "id": "closing",
+      "type": "message",
+      "voice": true,
+      "content": "You did it. You showed up for yourself today. I'm proud of you.",
+      "next": null
+    }
+  ]
+}

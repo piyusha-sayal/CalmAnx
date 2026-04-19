@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CalmAnx - Check-In</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                "on-primary-container": "#224228",
+                "surface-container": "#f2ede9",
+                "surface-bright": "#fef8f4",
+                "secondary": "#64597e",
+                "on-background": "#1d1b19",
+                "surface-variant": "#e6e2de",
+                "secondary-fixed-dim": "#cec0eb",
+                "primary": "#456649",
+                "on-primary-fixed": "#01210a",
+                "on-secondary-fixed-variant": "#4c4165",
+                "on-error": "#ffffff",
+                "surface-dim": "#ded9d5",
+                "surface-container-highest": "#e6e2de",
+                "on-tertiary": "#ffffff",
+                "inverse-surface": "#32302e",
+                "on-surface-variant": "#424841",
+                "on-primary-fixed-variant": "#2e4e33",
+                "error-container": "#ffdad6",
+                "on-tertiary-container": "#573039",
+                "on-secondary": "#ffffff",
+                "surface": "#fef8f4",
+                "on-secondary-fixed": "#1f1637",
+                "outline": "#727971",
+                "tertiary-container": "#cd98a2",
+                "primary-fixed-dim": "#abd0ac",
+                "tertiary-fixed": "#ffd9df",
+                "on-secondary-container": "#64597e",
+                "surface-tint": "#456649",
+                "on-tertiary-fixed-variant": "#643b44",
+                "on-tertiary-fixed": "#311119",
+                "tertiary": "#7e525b",
+                "background": "#fef8f4",
+                "secondary-container": "#e2d3ff",
+                "inverse-on-surface": "#f5f0ec",
+                "surface-container-low": "#f8f3ef",
+                "primary-fixed": "#c6ecc7",
+                "inverse-primary": "#abd0ac",
+                "surface-container-lowest": "#ffffff",
+                "tertiary-fixed-dim": "#f0b8c2",
+                "secondary-fixed": "#e9ddff",
+                "error": "#ba1a1a",
+                "primary-container": "#8baf8d",
+                "on-surface": "#1d1b19",
+                "surface-container-high": "#ece7e3",
+                "outline-variant": "#c2c8bf",
+                "on-primary": "#ffffff",
+                "on-error-container": "#93000a"
+            },
+            "borderRadius": {
+                "DEFAULT": "1rem",
+                "lg": "2rem",
+                "xl": "3rem",
+                "full": "9999px"
+            },
+            "fontFamily": {
+                "headline": ["Manrope"],
+                "body": ["Plus Jakarta Sans"],
+                "label": ["Plus Jakarta Sans"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background: linear-gradient(135deg, #F5F0EC 0%, #E8F0EA 100%);
+            min-height: 100vh;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.45);
+            backdrop-filter: blur(40px);
+            -webkit-backdrop-filter: blur(40px);
+            border-top: 0.5px solid rgba(255, 255, 255, 0.2);
+            border-left: 0.5px solid rgba(255, 255, 255, 0.2);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="text-on-surface antialiased overflow-hidden">
+<!-- Top Navigation Anchor -->
+<header class="bg-transparent text-[#456649] dark:text-[#8BAF8D] docked full-width top-0 pt-4 fixed w-full z-10">
+<div class="flex justify-between items-center px-6 w-full max-w-md mx-auto">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden border-2 border-white/40 shadow-sm">
+<img alt="User" class="w-full h-full object-cover" data-alt="close-up portrait of a serene young woman with soft natural lighting and neutral background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtBZyAmlkqpujO3Dbr8sMrxSlyquLo0a8klQSbYfqLpKDcSr6ylFx4bxgkP9GNyd85tCjhb5GxFVrFr5SJAKzaO-QGVuc6P86DEahkWp_sOqg3-bnGrSwBO7bPkJS2hvLIgNBDOQc1iVC4yXA0FNyCMDvN9giwYyfJDl4K8NSYM_oN2WPt5ai_aEA3P1pQt8EqQSg9GKhE_ApVOaN2Zj9JfLj_6rHf3DUT9mC9SiWbn7c4cOutBSIOch3Or9TSo0TIYzfI1Tt-jY41"/>
+</div>
+<h1 class="text-[#456649] dark:text-[#8BAF8D] text-2xl font-bold font-headline tracking-tight">Good morning, Jamie</h1>
+</div>
+<button class="material-symbols-outlined text-2xl hover:opacity-80 transition-opacity">calendar_today</button>
+</div>
+</header>
+<!-- Main Canvas -->
+<main class="relative h-screen flex items-center justify-center px-6 pb-24">
+<!-- Background Artistic Element -->
+<div class="absolute inset-0 pointer-events-none overflow-hidden">
+<div class="absolute -top-24 -left-24 w-96 h-96 bg-secondary-container/30 rounded-full blur-[100px]"></div>
+<div class="absolute top-1/2 -right-32 w-80 h-80 bg-primary-container/20 rounded-full blur-[80px]"></div>
+</div>
+<!-- Glassmorphic Card Container -->
+<div class="glass-card w-full max-w-md rounded-xl p-8 flex flex-col items-center text-center shadow-[0_12px_48px_rgba(29,27,25,0.05)]">
+<div class="mb-8">
+<span class="inline-flex items-center justify-center w-16 h-16 rounded-full bg-primary-fixed mb-6">
+<span class="material-symbols-outlined text-primary text-3xl">self_care</span>
+</span>
+<h2 class="text-3xl font-headline font-bold text-on-surface mb-3 tracking-tight">How are you feeling right now?</h2>
+<p class="text-on-surface-variant font-body leading-relaxed">Take a breath and tune in. Your state helps us tailor your sanctuary.</p>
+</div>
+<!-- Soft Pill Chips Grid -->
+<div class="w-full grid grid-cols-1 gap-3">
+<!-- Option: Calm (Active selection state shown for demo) -->
+<button class="group flex items-center justify-between w-full px-6 py-5 bg-gradient-to-br from-[#456649] to-[#8BAF8D] text-white rounded-xl shadow-lg transition-all transform scale-[1.02] active:scale-95">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1;">spa</span>
+<span class="font-body font-semibold text-lg">Calm</span>
+</div>
+<span class="material-symbols-outlined">check_circle</span>
+</button>
+<!-- Option: Good -->
+<button class="group flex items-center w-full px-6 py-5 bg-surface-container-lowest hover:bg-primary-container/10 text-on-surface rounded-xl transition-all active:scale-95">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-2xl text-primary">sentiment_satisfied</span>
+<span class="font-body font-medium text-lg">Good</span>
+</div>
+</button>
+<!-- Option: Okay -->
+<button class="group flex items-center w-full px-6 py-5 bg-surface-container-lowest hover:bg-primary-container/10 text-on-surface rounded-xl transition-all active:scale-95">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-2xl text-primary">sentiment_neutral</span>
+<span class="font-body font-medium text-lg">Okay</span>
+</div>
+</button>
+<!-- Option: Anxious -->
+<button class="group flex items-center w-full px-6 py-5 bg-surface-container-lowest hover:bg-secondary-container/20 text-on-surface rounded-xl transition-all active:scale-95">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-2xl text-secondary">psychology</span>
+<span class="font-body font-medium text-lg">Anxious</span>
+</div>
+</button>
+<!-- Option: Low -->
+<button class="group flex items-center w-full px-6 py-5 bg-surface-container-lowest hover:bg-tertiary-container/10 text-on-surface rounded-xl transition-all active:scale-95">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-2xl text-tertiary">mood_bad</span>
+<span class="font-body font-medium text-lg">Low</span>
+</div>
+</button>
+</div>
+<!-- Tertiary Action -->
+<button class="mt-8 text-on-surface-variant font-body text-sm hover:underline decoration-primary/30 transition-all">
+                Not sure? Guided scan
+            </button>
+</div>
+</main>
+<!-- Bottom Navigation Shell -->
+<nav class="fixed bottom-6 left-0 right-0 z-50 flex justify-around items-center h-20 px-2">
+<div class="fixed bottom-6 left-1/2 -translate-x-1/2 w-[92%] rounded-full bg-[#F5F0EC]/70 dark:bg-[#1D1B19]/70 backdrop-blur-2xl shadow-[0_12px_48px_rgba(29,27,25,0.05)] border-[0.5px] border-white/20 flex justify-around items-center h-20 px-4">
+<a class="flex flex-col items-center justify-center text-[#1D1B19]/50 dark:text-white/50 px-4 py-2 hover:bg-[#8BAF8D]/10 rounded-full transition-all active:scale-95" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-label font-medium text-[11px] mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-gradient-to-br from-[#456649] to-[#8BAF8D] text-white rounded-full px-4 py-2 transition-all active:scale-95" href="#">
+<span class="material-symbols-outlined" data-icon="self_care" style="font-variation-settings: 'FILL' 1;">self_care</span>
+<span class="font-label font-medium text-[11px] mt-1">Check-In</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#1D1B19]/50 dark:text-white/50 px-4 py-2 hover:bg-[#8BAF8D]/10 rounded-full transition-all active:scale-95" href="#">
+<span class="material-symbols-outlined" data-icon="menu_book">menu_book</span>
+<span class="font-label font-medium text-[11px] mt-1">Learn</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#1D1B19]/50 dark:text-white/50 px-4 py-2 hover:bg-[#8BAF8D]/10 rounded-full transition-all active:scale-95" href="#">
+<span class="material-symbols-outlined" data-icon="analytics">analytics</span>
+<span class="font-label font-medium text-[11px] mt-1">Insights</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#1D1B19]/50 dark:text-white/50 px-4 py-2 hover:bg-[#8BAF8D]/10 rounded-full transition-all active:scale-95" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="font-label font-medium text-[11px] mt-1">Settings</span>
+</a>
+</div>
+</nav>
+</body></html>

@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CalmAnx Insights</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-container": "#224228",
+                        "surface-container": "#f2ede9",
+                        "surface-bright": "#fef8f4",
+                        "secondary": "#64597e",
+                        "on-background": "#1d1b19",
+                        "surface-variant": "#e6e2de",
+                        "secondary-fixed-dim": "#cec0eb",
+                        "primary": "#456649",
+                        "on-primary-fixed": "#01210a",
+                        "on-secondary-fixed-variant": "#4c4165",
+                        "on-error": "#ffffff",
+                        "surface-dim": "#ded9d5",
+                        "surface-container-highest": "#e6e2de",
+                        "on-tertiary": "#ffffff",
+                        "inverse-surface": "#32302e",
+                        "on-surface-variant": "#424841",
+                        "on-primary-fixed-variant": "#2e4e33",
+                        "error-container": "#ffdad6",
+                        "on-tertiary-container": "#573039",
+                        "on-secondary": "#ffffff",
+                        "surface": "#fef8f4",
+                        "on-secondary-fixed": "#1f1637",
+                        "outline": "#727971",
+                        "tertiary-container": "#cd98a2",
+                        "primary-fixed-dim": "#abd0ac",
+                        "tertiary-fixed": "#ffd9df",
+                        "on-secondary-container": "#64597e",
+                        "surface-tint": "#456649",
+                        "on-tertiary-fixed-variant": "#643b44",
+                        "on-tertiary-fixed": "#311119",
+                        "tertiary": "#7e525b",
+                        "background": "#fef8f4",
+                        "secondary-container": "#e2d3ff",
+                        "inverse-on-surface": "#f5f0ec",
+                        "surface-container-low": "#f8f3ef",
+                        "primary-fixed": "#c6ecc7",
+                        "inverse-primary": "#abd0ac",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary-fixed-dim": "#f0b8c2",
+                        "secondary-fixed": "#e9ddff",
+                        "error": "#ba1a1a",
+                        "primary-container": "#8baf8d",
+                        "on-surface": "#1d1b19",
+                        "surface-container-high": "#ece7e3",
+                        "outline-variant": "#c2c8bf",
+                        "on-primary": "#ffffff",
+                        "on-error-container": "#93000a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Plus Jakarta Sans"],
+                        "label": ["Plus Jakarta Sans"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background: linear-gradient(180deg, #F5F0EC 0%, #E8F0EA 100%);
+            min-height: 100vh;
+        }
+        h1, h2, h3 {
+            font-family: 'Manrope', sans-serif;
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 0.5px solid rgba(255, 255, 255, 0.2);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="text-on-surface antialiased pb-32">
+<!-- TopAppBar -->
+<header class="bg-transparent docked full-width top-0 pt-4 flex justify-between items-center px-6 w-full max-w-md mx-auto sticky z-50">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container-high overflow-hidden">
+<img alt="User profile photo" class="w-full h-full object-cover" data-alt="Close up portrait of a smiling woman with natural lighting in a peaceful outdoor setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBrvhAcqyY5izQnJIc8UuyyOCc5uxmKyPwv4rAqajKGtv6eUFoFWoMv2EsixxiZA8XsVEo8WBkn-ItzjbCjXjZUb2jXPpsxHqWHKWpBvI_A7gMg-97kqFrlqQXYNZjizIBsn-zRMQfaXe4qAl-LlHIRfC9NoNVvkzLBiHm_ZzLDCMZdRnE9ODbU60Z1vDRzQI97v8ZACvux01kgtS5RMXLPx53udjbTUNzT9e7NCjVcls7qLxglRBVWGgZBZjFsbnX0itkvoC9bhmD7"/>
+</div>
+<h1 class="text-[#456649] dark:text-[#8BAF8D] text-2xl font-bold tracking-tight">Insights</h1>
+</div>
+<button class="w-10 h-10 flex items-center justify-center text-[#456649] dark:text-[#8BAF8D] hover:opacity-80 transition-opacity">
+<span class="material-symbols-outlined" data-icon="calendar_today">calendar_today</span>
+</button>
+</header>
+<main class="max-w-md mx-auto px-6 mt-8 space-y-8">
+<!-- Stats Row -->
+<section class="grid grid-cols-2 gap-4">
+<div class="bg-surface-container-lowest p-6 rounded-lg flex flex-col items-center justify-center text-center">
+<span class="text-on-surface-variant text-sm font-medium mb-1">Avg Mood</span>
+<div class="flex items-baseline gap-1">
+<span class="text-3xl font-extrabold text-primary">7.8</span>
+<span class="text-xs text-primary/60 font-bold">/ 10</span>
+</div>
+<div class="mt-2 text-[10px] px-2 py-0.5 bg-primary/10 text-primary rounded-full">Steady Growth</div>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-lg flex flex-col items-center justify-center text-center">
+<span class="text-on-surface-variant text-sm font-medium mb-1">Streak</span>
+<div class="flex items-baseline gap-1">
+<span class="text-3xl font-extrabold text-tertiary">12</span>
+<span class="text-xs text-tertiary/60 font-bold">Days</span>
+</div>
+<div class="mt-2 text-[10px] px-2 py-0.5 bg-tertiary/10 text-tertiary rounded-full">Personal Best</div>
+</div>
+</section>
+<!-- 7-Day Mood Chart -->
+<section class="bg-surface-container-lowest p-8 rounded-lg">
+<div class="flex justify-between items-end mb-8">
+<div>
+<h2 class="text-xl font-bold text-on-surface">Weekly Balance</h2>
+<p class="text-sm text-on-surface-variant">Your emotional landscape</p>
+</div>
+<span class="text-xs font-bold text-primary px-3 py-1 bg-primary-fixed rounded-full">Last 7 Days</span>
+</div>
+<div class="flex items-end justify-between h-48 gap-2 px-2">
+<!-- Chart Bars -->
+<div class="flex flex-col items-center flex-1 h-full justify-end group">
+<div class="w-full bg-primary-container rounded-t-full transition-all duration-500 hover:brightness-105" style="height: 70%"></div>
+<span class="mt-3 text-[10px] font-bold text-on-surface-variant">MON</span>
+</div>
+<div class="flex flex-col items-center flex-1 h-full justify-end group">
+<div class="w-full bg-[#E6C35C] rounded-t-full transition-all duration-500 hover:brightness-105" style="height: 45%"></div>
+<span class="mt-3 text-[10px] font-bold text-on-surface-variant">TUE</span>
+</div>
+<div class="flex flex-col items-center flex-1 h-full justify-end group">
+<div class="w-full bg-primary-container rounded-t-full transition-all duration-500 hover:brightness-105" style="height: 85%"></div>
+<span class="mt-3 text-[10px] font-bold text-on-surface-variant">WED</span>
+</div>
+<div class="flex flex-col items-center flex-1 h-full justify-end group">
+<div class="w-full bg-tertiary-container rounded-t-full transition-all duration-500 hover:brightness-105" style="height: 35%"></div>
+<span class="mt-3 text-[10px] font-bold text-on-surface-variant">THU</span>
+</div>
+<div class="flex flex-col items-center flex-1 h-full justify-end group">
+<div class="w-full bg-primary-container rounded-t-full transition-all duration-500 hover:brightness-105" style="height: 60%"></div>
+<span class="mt-3 text-[10px] font-bold text-on-surface-variant">FRI</span>
+</div>
+<div class="flex flex-col items-center flex-1 h-full justify-end group">
+<div class="w-full bg-[#E6C35C] rounded-t-full transition-all duration-500 hover:brightness-105" style="height: 50%"></div>
+<span class="mt-3 text-[10px] font-bold text-on-surface-variant">SAT</span>
+</div>
+<div class="flex flex-col items-center flex-1 h-full justify-end group">
+<div class="w-full bg-primary-container rounded-t-full transition-all duration-500 hover:brightness-105" style="height: 95%"></div>
+<span class="mt-3 text-[10px] font-bold text-on-surface-variant">SUN</span>
+</div>
+</div>
+<!-- Legend -->
+<div class="flex justify-center gap-4 mt-8">
+<div class="flex items-center gap-1.5">
+<div class="w-2 h-2 rounded-full bg-primary-container"></div>
+<span class="text-[10px] font-medium text-on-surface-variant">Calm</span>
+</div>
+<div class="flex items-center gap-1.5">
+<div class="w-2 h-2 rounded-full bg-[#E6C35C]"></div>
+<span class="text-[10px] font-medium text-on-surface-variant">Wavy</span>
+</div>
+<div class="flex items-center gap-1.5">
+<div class="w-2 h-2 rounded-full bg-tertiary-container"></div>
+<span class="text-[10px] font-medium text-on-surface-variant">Stormy</span>
+</div>
+</div>
+</section>
+<!-- Smart Pattern Detection -->
+<section class="space-y-4">
+<h3 class="text-lg font-bold px-1">Smart Pattern Detection</h3>
+<div class="bg-secondary-container p-6 rounded-lg relative overflow-hidden">
+<div class="relative z-10 flex gap-4">
+<div class="w-12 h-12 rounded-full bg-white/40 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">lightbulb</span>
+</div>
+<div>
+<h4 class="font-bold text-secondary text-base">Evening Reflection Impact</h4>
+<p class="text-sm text-secondary/80 mt-1">Days ending with Check-Ins show 40% higher morning mood scores.</p>
+</div>
+</div>
+<!-- Abstract Grain/Gradient Overlay -->
+<div class="absolute top-0 right-0 w-32 h-32 bg-secondary/10 rounded-full blur-3xl -mr-16 -mt-16"></div>
+</div>
+<div class="bg-secondary-container p-6 rounded-lg relative overflow-hidden">
+<div class="relative z-10 flex gap-4">
+<div class="w-12 h-12 rounded-full bg-white/40 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">bedtime</span>
+</div>
+<div>
+<h4 class="font-bold text-secondary text-base">Sleep-Mood Correlation</h4>
+<p class="text-sm text-secondary/80 mt-1">Your restlessness peak is 11 PM. Try starting 'Wind Down' at 10:15 PM.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Trigger Frequency -->
+<section class="bg-surface-container-lowest p-8 rounded-lg">
+<h2 class="text-xl font-bold text-on-surface mb-6">Trigger Frequency</h2>
+<div class="space-y-6">
+<div class="space-y-2">
+<div class="flex justify-between text-sm">
+<span class="font-semibold">Workload Stress</span>
+<span class="text-on-surface-variant">8 times</span>
+</div>
+<div class="w-full h-2.5 bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-tertiary-container rounded-full" style="width: 80%"></div>
+</div>
+</div>
+<div class="space-y-2">
+<div class="flex justify-between text-sm">
+<span class="font-semibold">Social Anxiety</span>
+<span class="text-on-surface-variant">5 times</span>
+</div>
+<div class="w-full h-2.5 bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-tertiary-container opacity-60 rounded-full" style="width: 50%"></div>
+</div>
+</div>
+<div class="space-y-2">
+<div class="flex justify-between text-sm">
+<span class="font-semibold">Lack of Sleep</span>
+<span class="text-on-surface-variant">3 times</span>
+</div>
+<div class="w-full h-2.5 bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-tertiary-container opacity-30 rounded-full" style="width: 30%"></div>
+</div>
+</div>
+</div>
+<div class="mt-8 pt-6 border-t border-surface-variant">
+<button class="w-full flex items-center justify-center gap-2 text-primary font-bold text-sm">
+                    View Full History
+                    <span class="material-symbols-outlined text-lg">arrow_forward</span>
+</button>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-6 left-0 right-0 z-50 flex justify-around items-center h-20 px-2 max-w-md mx-auto">
+<div class="fixed bottom-0 left-1/2 -translate-x-1/2 w-[92%] h-16 bg-[#F5F0EC]/70 dark:bg-[#1D1B19]/70 backdrop-blur-2xl rounded-full border-[0.5px] border-white/20 shadow-[0_12px_48px_rgba(29,27,25,0.05)] flex justify-around items-center px-2">
+<a class="flex flex-col items-center justify-center text-[#1D1B19]/50 dark:text-white/50 px-4 py-2 hover:bg-[#8BAF8D]/10 rounded-full transition-all" href="#">
+<span class="material-symbols-outlined text-[24px]" data-icon="home">home</span>
+<span class="font-medium text-[11px] mt-0.5">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#1D1B19]/50 dark:text-white/50 px-4 py-2 hover:bg-[#8BAF8D]/10 rounded-full transition-all" href="#">
+<span class="material-symbols-outlined text-[24px]" data-icon="self_care">self_care</span>
+<span class="font-medium text-[11px] mt-0.5">Check-In</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#1D1B19]/50 dark:text-white/50 px-4 py-2 hover:bg-[#8BAF8D]/10 rounded-full transition-all" href="#">
+<span class="material-symbols-outlined text-[24px]" data-icon="menu_book">menu_book</span>
+<span class="font-medium text-[11px] mt-0.5">Learn</span>
+</a>
+<!-- Active State for Insights -->
+<a class="flex flex-col items-center justify-center bg-gradient-to-br from-[#456649] to-[#8BAF8D] text-white rounded-full px-4 py-2 transition-all" href="#">
+<span class="material-symbols-outlined text-[24px]" data-icon="analytics" style="font-variation-settings: 'FILL' 1;">analytics</span>
+<span class="font-medium text-[11px] mt-0.5">Insights</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#1D1B19]/50 dark:text-white/50 px-4 py-2 hover:bg-[#8BAF8D]/10 rounded-full transition-all" href="#">
+<span class="material-symbols-outlined text-[24px]" data-icon="settings">settings</span>
+<span class="font-medium text-[11px] mt-0.5">Settings</span>
+</a>
+</div>
+</nav>
+</body></html>

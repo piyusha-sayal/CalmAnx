@@ -1,0 +1,11 @@
+name = "calmanx-api"
+main = "worker/index.js"
+compatibility_date = "2024-09-23"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "calmanx-db"
+database_id = "2c2b77a9-7318-4a18-a2c9-e0b7bca849d7"
+
+[vars]
+JWT_SECRET = "43Vikas@89#%"

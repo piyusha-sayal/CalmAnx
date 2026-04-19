@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">CalmAnx</string>
+    <string name="title_activity_main">CalmAnx</string>
+    <string name="package_name">com.calmAnx.app</string>
+    <string name="custom_url_scheme">com.calmAnx.app</string>
+</resources>

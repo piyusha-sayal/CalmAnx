@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Breathing Space</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary": "#ffffff",
+                        "outline": "#727971",
+                        "primary-fixed": "#c6ecc7",
+                        "surface-container-high": "#ece7e3",
+                        "on-error": "#ffffff",
+                        "outline-variant": "#c2c8bf",
+                        "on-background": "#1d1b19",
+                        "surface": "#fef8f4",
+                        "background": "#fef8f4",
+                        "tertiary-container": "#cd98a2",
+                        "on-primary": "#ffffff",
+                        "on-secondary-fixed-variant": "#4c4165",
+                        "tertiary-fixed": "#ffd9df",
+                        "primary": "#456649",
+                        "secondary-container": "#e2d3ff",
+                        "primary-fixed-dim": "#abd0ac",
+                        "surface-variant": "#e6e2de",
+                        "tertiary-fixed-dim": "#f0b8c2",
+                        "surface-dim": "#ded9d5",
+                        "on-secondary-fixed": "#1f1637",
+                        "on-secondary-container": "#64597e",
+                        "error": "#ba1a1a",
+                        "inverse-on-surface": "#f5f0ec",
+                        "on-surface-variant": "#424841",
+                        "surface-container": "#f2ede9",
+                        "secondary-fixed-dim": "#cec0eb",
+                        "secondary": "#64597e",
+                        "on-tertiary-fixed": "#311119",
+                        "on-primary-fixed": "#01210a",
+                        "on-primary-fixed-variant": "#2e4e33",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-container": "#8baf8d",
+                        "surface-bright": "#fef8f4",
+                        "on-tertiary-fixed-variant": "#643b44",
+                        "inverse-surface": "#32302e",
+                        "on-error-container": "#93000a",
+                        "tertiary": "#7e525b",
+                        "surface-container-highest": "#e6e2de",
+                        "surface-tint": "#456649",
+                        "on-tertiary-container": "#573039",
+                        "on-tertiary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "inverse-primary": "#abd0ac",
+                        "surface-container-low": "#f8f3ef",
+                        "on-primary-container": "#224228",
+                        "secondary-fixed": "#e9ddff",
+                        "on-surface": "#1d1b19"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Plus Jakarta Sans"],
+                        "label": ["Plus Jakarta Sans"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        
+        @keyframes breathing {
+            0%, 100% { transform: scale(1); opacity: 0.8; }
+            40% { transform: scale(1.06); opacity: 1; }
+            60% { transform: scale(1.06); opacity: 1; }
+        }
+
+        .animate-breathing-ring {
+            animation: breathing 10s ease-in-out infinite;
+        }
+
+        @keyframes bg-shift {
+            0%, 100% { background-color: #F5F0EC; }
+            50% { background-color: #E8F0EA; }
+        }
+
+        .animate-bg-soft {
+            animation: bg-shift 12s ease-in-out infinite;
+        }
+
+        @keyframes text-fade {
+            0%, 100% { opacity: 0; content: "Breathe in"; }
+            10%, 40% { opacity: 1; content: "Breathe in"; }
+            45%, 55% { opacity: 1; content: "Hold"; }
+            60%, 90% { opacity: 1; content: "Breathe out"; }
+            95% { opacity: 0; }
+        }
+
+        .breathing-text::after {
+            content: "Breathe in";
+            animation: text-fade 10s infinite;
+        }
+
+        .glass-edge {
+            box-shadow: inset 0.5px 0.5px 0px 0px rgba(255, 255, 255, 0.2);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body bg-surface text-on-surface m-0 p-0 overflow-hidden select-none animate-bg-soft">
+<!-- Top App Bar (Minimal Close Only) -->
+<header class="fixed top-0 left-0 right-0 z-50 flex justify-end items-center px-6 py-6 md:px-12">
+<button class="w-12 h-12 flex items-center justify-center rounded-full bg-white/30 backdrop-blur-xl glass-edge text-on-surface-variant hover:opacity-80 transition-opacity">
+<span class="material-symbols-outlined" data-icon="close">close</span>
+</button>
+</header>
+<!-- Main Immersion Canvas -->
+<main class="relative w-full h-screen flex flex-col items-center justify-center px-8 text-center">
+<!-- Background Ambient Glows -->
+<div class="absolute inset-0 pointer-events-none overflow-hidden">
+<div class="absolute -top-[10%] -left-[10%] w-[60%] h-[60%] rounded-full bg-primary/5 blur-[120px]"></div>
+<div class="absolute -bottom-[10%] -right-[10%] w-[60%] h-[60%] rounded-full bg-secondary-container/20 blur-[120px]"></div>
+</div>
+<!-- Content Stack -->
+<div class="relative z-10 flex flex-col items-center gap-12">
+<div class="space-y-4">
+<h1 class="font-headline font-extrabold text-4xl md:text-5xl tracking-tight text-primary leading-tight">
+                    Breathing Space
+                </h1>
+<p class="font-body text-lg text-on-surface/60 max-w-xs mx-auto">
+                    Breathe with the circle
+                </p>
+</div>
+<!-- Breathing Ring Container -->
+<div class="relative flex items-center justify-center w-80 h-80 md:w-96 md:h-96">
+<!-- Outer Ring (Steady) -->
+<div class="absolute inset-0 border-[0.5px] border-primary/20 rounded-full"></div>
+<!-- Inner Pulse Ring -->
+<div class="animate-breathing-ring absolute inset-4 md:inset-6 rounded-full bg-gradient-to-br from-primary/10 to-primary-container/30 backdrop-blur-sm border border-white/40 flex items-center justify-center shadow-xl shadow-primary/5 glass-edge">
+<!-- Core Center -->
+<div class="w-3/4 h-3/4 rounded-full bg-gradient-to-br from-primary to-primary-container flex flex-col items-center justify-center text-white shadow-2xl">
+<span class="breathing-text font-headline font-bold text-2xl md:text-3xl tracking-wide"></span>
+</div>
+</div>
+<!-- Particle Accents (Static Decorative) -->
+<div class="absolute -top-4 left-1/2 -translate-x-1/2 w-2 h-2 rounded-full bg-tertiary-container/40"></div>
+<div class="absolute bottom-12 -left-2 w-3 h-3 rounded-full bg-secondary-container/30"></div>
+</div>
+<!-- Instructions / Progress -->
+<div class="flex items-center gap-6 mt-4">
+<div class="flex flex-col items-center gap-2 opacity-60">
+<div class="w-1 h-1 rounded-full bg-primary"></div>
+<span class="text-[10px] uppercase tracking-widest font-bold">4s In</span>
+</div>
+<div class="w-12 h-[1px] bg-outline-variant/30"></div>
+<div class="flex flex-col items-center gap-2 opacity-60">
+<div class="w-1 h-1 rounded-full bg-primary"></div>
+<span class="text-[10px] uppercase tracking-widest font-bold">2s Hold</span>
+</div>
+<div class="w-12 h-[1px] bg-outline-variant/30"></div>
+<div class="flex flex-col items-center gap-2 opacity-60">
+<div class="w-1 h-1 rounded-full bg-primary"></div>
+<span class="text-[10px] uppercase tracking-widest font-bold">4s Out</span>
+</div>
+</div>
+</div>
+<!-- Bottom Narrative Card (Bento Style Fragment) -->
+<div class="fixed bottom-12 left-6 right-6 md:left-auto md:right-12 md:max-w-xs">
+<div class="bg-surface-container-lowest/80 backdrop-blur-2xl rounded-lg p-6 glass-edge shadow-sm text-left">
+<div class="flex items-center gap-3 mb-3">
+<div class="w-8 h-8 rounded-full bg-primary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-primary scale-75" data-icon="spa" style="font-variation-settings: 'FILL' 1;">spa</span>
+</div>
+<span class="font-headline font-semibold text-sm text-primary">Daily Focus</span>
+</div>
+<p class="text-sm text-on-surface-variant leading-relaxed">
+                    Centering your breath for just 2 minutes can lower cortisol levels and improve cognitive clarity.
+                </p>
+</div>
+</div>
+</main>
+<!-- Decorative Corner Element -->
+<div class="fixed bottom-0 left-0 p-12 hidden lg:block">
+<img class="w-48 h-48 object-cover rounded-xl opacity-20 grayscale transition-all hover:grayscale-0 hover:opacity-40" data-alt="abstract macro shot of soft green plant veins with gentle sunlight filtering through organic textures" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCfYGsTbxPzs31UkRQanUFDqha-gC94J8XtYZewzD0ds2rBGY3NRbkid8YcLm43vWJGWVsA7eWuM_rp_dfhugUs-kqM4E0E93HVTLzQedeVaqDWhPAe8O54ApUqyS-K31qcwITRHihR98NxzAB9N2IFwv0eC9-69OfwxEjQ56a2PXj3JcraUdGkG3gtzmnB0rgrZ5iPMJi_wp1s6aXQzUPrmj1SWB_jsblIUC5Y2Oeudf95fVdBphJ2FREVn3XxcC21pL30c3F69-je"/>
+</div>
+</body></html>
